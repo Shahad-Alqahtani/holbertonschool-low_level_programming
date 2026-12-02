@@ -1,0 +1,42 @@
+==5438== Memcheck, a memory error detector
+==5438== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==5438== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==5438== Command: ./programs/crash_example
+==5438== 
+==5438== Invalid write of size 4
+==5438==    at 0x400128A: main (crash_example.c:32)
+==5438==  Address 0x0 is not stack'd, malloc'd or (recently) free'd
+==5438== 
+==5438== 
+==5438== Process terminating with default action of signal 11 (SIGSEGV)
+==5438==  Access not within mapped region at address 0x0
+==5438==    at 0x400128A: main (crash_example.c:32)
+==5438==  If you believe this happened as a result of a stack
+==5438==  overflow in your program's main thread (unlikely but
+==5438==  possible), you can try to increase the size of the
+==5438==  main thread stack using the --main-stacksize= flag.
+==5438==  The main thread stack size used in this run was 8388608.
+==5438== 
+==5438== HEAP SUMMARY:
+==5438==     in use at exit: 4,096 bytes in 1 blocks
+==5438==   total heap usage: 1 allocs, 0 frees, 4,096 bytes allocated
+==5438== 
+==5438== 4,096 bytes in 1 blocks are still reachable in loss record 1 of 1
+==5438==    at 0x4850858: malloc (vg_replace_malloc.c:447)
+==5438==    by 0x48F8A0B: _IO_file_doallocate (filedoalloc.c:91)
+==5438==    by 0x4909F45: _IO_doallocbuf (genops.c:373)
+==5438==    by 0x49075F8: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:781)
+==5438==    by 0x49081F2: _IO_new_file_xsputn (fileops.c:1307)
+==5438==    by 0x49081F2: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1260)
+==5438==    by 0x48FB8D9: puts (ioputs.c:40)
+==5438==    by 0x400125E: main (crash_example.c:27)
+==5438== 
+==5438== LEAK SUMMARY:
+==5438==    definitely lost: 0 bytes in 0 blocks
+==5438==    indirectly lost: 0 bytes in 0 blocks
+==5438==      possibly lost: 0 bytes in 0 blocks
+==5438==    still reachable: 4,096 bytes in 1 blocks
+==5438==         suppressed: 0 bytes in 0 blocks
+==5438== 
+==5438== For lists of detected and suppressed errors, rerun with: -s
+==5438== ERROR SUMMARY: 1 errors from 1 contexts (suppressed: 0 from 0)

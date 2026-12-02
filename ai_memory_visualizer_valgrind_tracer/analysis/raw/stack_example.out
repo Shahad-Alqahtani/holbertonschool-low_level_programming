@@ -1,0 +1,47 @@
+==5450== Memcheck, a memory error detector
+==5450== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==5450== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==5450== Command: ./programs/stack_example
+==5450== 
+stack_example: recursion and stack frames
+[enter] depth=0
+  &local_int=0x1ffefffe04  p_local=0x1ffefffe04  local_int=100
+  local_buf=0x1ffefffe10  local_buf[0]=A
+  &marker=0x1ffefffe54  marker=0
+[enter] depth=1
+  &local_int=0x1ffefffdd4  p_local=0x1ffefffdd4  local_int=101
+  local_buf=0x1ffefffde0  local_buf[0]=B
+  &marker=0x1ffefffe24  marker=10
+[enter] depth=2
+  &local_int=0x1ffefffda4  p_local=0x1ffefffda4  local_int=102
+  local_buf=0x1ffefffdb0  local_buf[0]=C
+  &marker=0x1ffefffdf4  marker=20
+[enter] depth=3
+  &local_int=0x1ffefffd74  p_local=0x1ffefffd74  local_int=103
+  local_buf=0x1ffefffd80  local_buf[0]=D
+  &marker=0x1ffefffdc4  marker=30
+[exit] depth=3
+  &local_int=0x1ffefffd74  p_local=0x1ffefffd74  local_int=103
+  local_buf=0x1ffefffd80  local_buf[0]=D
+  &marker=0x1ffefffdc4  marker=30
+[exit] depth=2
+  &local_int=0x1ffefffda4  p_local=0x1ffefffda4  local_int=102
+  local_buf=0x1ffefffdb0  local_buf[0]=C
+  &marker=0x1ffefffdf4  marker=20
+[exit] depth=1
+  &local_int=0x1ffefffdd4  p_local=0x1ffefffdd4  local_int=101
+  local_buf=0x1ffefffde0  local_buf[0]=B
+  &marker=0x1ffefffe24  marker=10
+[exit] depth=0
+  &local_int=0x1ffefffe04  p_local=0x1ffefffe04  local_int=100
+  local_buf=0x1ffefffe10  local_buf[0]=A
+  &marker=0x1ffefffe54  marker=0
+==5450== 
+==5450== HEAP SUMMARY:
+==5450==     in use at exit: 0 bytes in 0 blocks
+==5450==   total heap usage: 1 allocs, 1 frees, 4,096 bytes allocated
+==5450== 
+==5450== All heap blocks were freed -- no leaks are possible
+==5450== 
+==5450== For lists of detected and suppressed errors, rerun with: -s
+==5450== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
