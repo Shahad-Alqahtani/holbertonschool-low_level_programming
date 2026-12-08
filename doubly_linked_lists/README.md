@@ -5,4 +5,5 @@ This project covers doubly linked lists in C.
 ## Files
 
 - 0-print_dlistint.c: Prints all elements of a doubly linked list.
+- 1-dlistint_len.c: Returns the number of elements in a doubly linked list.
 - lists.h: Contains the doubly linked list structure and function prototypes.
