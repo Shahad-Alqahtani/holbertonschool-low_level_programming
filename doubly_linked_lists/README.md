@@ -11,4 +11,5 @@ This project covers doubly linked lists in C.
 - 4-free_dlistint.c: Frees all nodes in a doubly linked list.
 - 5-get_dnodeint.c: Returns the node at a given index.
 - 6-sum_dlistint.c: Returns the sum of all node values.
+- 7-insert_dnodeint.c: Inserts a node at a given index.
 - lists.h: Contains the doubly linked list structure and function prototypes.
