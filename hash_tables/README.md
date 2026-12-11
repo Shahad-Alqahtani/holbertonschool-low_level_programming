@@ -7,4 +7,5 @@ This project is about hash tables, hash functions, and collision handling.
 - 0-hash_table_create.c: Creates a hash table.
 - 1-djb2.c: Implements the djb2 hash function.
 - 2-key_index.c: Calculates the index of a key.
+- 3-hash_table_set.c: Adds or updates an element in the hash table.
 - hash_tables.h: Contains the hash table structures and function prototypes.
