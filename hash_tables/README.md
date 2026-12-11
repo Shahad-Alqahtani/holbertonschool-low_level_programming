@@ -9,3 +9,4 @@ This project is about hash tables, hash functions, and collision handling.
 - 2-key_index.c: Calculates the index of a key.
 - 3-hash_table_set.c: Adds or updates an element in the hash table.
 - hash_tables.h: Contains the hash table structures and function prototypes.
+- 4-hash_table_get.c: Retrieves the value associated with a key in the hash table.
