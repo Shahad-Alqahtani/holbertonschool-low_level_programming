@@ -11,3 +11,4 @@ This project is about hash tables, hash functions, and collision handling.
 - hash_tables.h: Contains the hash table structures and function prototypes.
 - 4-hash_table_get.c: Retrieves the value associated with a key in the hash table.
 - 5-hash_table_print.c: Prints the keys and values of a hash table in array and list order.
+- 6-hash_table_delete.c: Deletes a hash table and frees all allocated memory.
