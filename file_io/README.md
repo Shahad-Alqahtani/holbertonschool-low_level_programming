@@ -25,3 +25,12 @@ using open(), write(), and close().
 
 The function does not create a missing file and supports NULL text
 content. It returns 1 on success and -1 on failure.
+
+## Task 3: cp
+
+Implemented a program that copies the contents of one file to another
+using open(), read(), write(), and close().
+
+The program reads 1024 bytes at a time and handles the required
+error codes for arguments, reading, writing, and closing.
+Created files use permissions 0664.
