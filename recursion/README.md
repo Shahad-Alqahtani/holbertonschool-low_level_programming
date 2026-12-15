@@ -9,3 +9,4 @@ This project introduces recursion in C programming.
 - 2. _strlen_recursion: Returns the length of a string using recursion.
 - 3. factorial: Returns the factorial of a given number using recursion.
 - 4. _pow_recursion: Returns x raised to the power of y using recursion.
+- 5. _sqrt_recursion: Returns the natural square root of a number using recursion.
