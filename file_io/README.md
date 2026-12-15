@@ -17,3 +17,11 @@ using open(), write(), and close().
 The function creates files with permissions rw------- (0600),
 truncates existing files, and supports NULL text content.
 It returns 1 on success and -1 on failure.
+
+## Task 2: Speak gently, she can hear
+
+Implemented append_text_to_file() to append text to an existing file
+using open(), write(), and close().
+
+The function does not create a missing file and supports NULL text
+content. It returns 1 on success and -1 on failure.
