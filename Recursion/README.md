@@ -1,0 +1,7 @@
+# Recursion
+
+This project introduces recursion in C programming.
+
+## Tasks
+
+- 0. _puts_recursion: Prints a string followed by a new line using recursion.
